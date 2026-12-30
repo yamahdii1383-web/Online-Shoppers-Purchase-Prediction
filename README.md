@@ -89,8 +89,7 @@ algorithms (Decision Tree, KNN, and Random Forest).
 
 Additional experiments and analyses included:
 
-- Class imbalance investigation
-- Overfitting assessment using training and testing F1-scores
+- Exploratory analysis of class imbalance and its impact on model evaluation- Overfitting assessment using training and testing F1-scores
 - Feature importance analysis
 - Model performance comparison with and without PageValues
 
@@ -112,9 +111,15 @@ data leakage concern that requires further investigation.
 
 ## Project Files
 
-This repository contains the project source code,
-Jupyter Notebook, dataset-related files, experimental results,
-and the final project report and presentation.
+This repository includes:
+
+- Python source code
+- Jupyter Notebook
+- Dataset and processed data files
+- Exploratory data analysis results
+- Model evaluation results
+- Final project report (PDF and Word)
+- Project presentation (PowerPoint)
 
 ## Author
 
